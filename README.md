@@ -66,7 +66,7 @@ Each CSS file in `css/components/` also starts with a markup example in its head
 | Modal | `pages/components/modal.html` | `.kt-modal` (+ `.is-open`, `--sm`, `--lg`, `--center`), `__dialog`, `__header`, `__title`, `__close`, `__body`, `__footer` |
 | Progress | `pages/components/progress.html` | `.kt-progress` (+ `--sm`, `--lg`, tones), `.kt-progress__bar` (`--kt-progress-color`), `.kt-bar-list` (`__row`, `__label`, `__value`) |
 | Navigation | `pages/components/navigation.html` | `.kt-nav`, `.kt-nav__link` (`aria-current="page"`), `.kt-nav__row` |
-| Tables | `pages/components/tables.html` | `.kt-table-wrap`, `.kt-table` (+ `--hover`, `--compact`, `--sticky`), `.kt-num` cells, `th[aria-sort]`, `tr.kt-table__subtotal`, `<tfoot>` totals |
+| Tables | `pages/components/tables.html` | `.kt-table-wrap` (+ `--bare`), `.kt-table` (+ `--hover`, `--compact`, `--sticky`), `.kt-num` cells, `th[aria-sort]`, `tr.kt-table__subtotal`, `<tfoot>` totals |
 | Thumbnails | `pages/components/thumbnails.html` | `.kt-thumb` (+ `--sm`/`--md`/`--lg`/`--xl`, `--kt-thumb-size`; `__caption`, `__badge`, `__corner`), `.kt-thumb-grid` |
 | Tooltip | `pages/components/tooltip.html` | `.kt-tooltip` + `data-tooltip="…"` (+ `--bottom`) |
 | Versus | `pages/components/versus.html` | `.kt-versus` (`__header`, `__label`): two options side by side with a label between |

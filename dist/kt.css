@@ -2742,6 +2742,13 @@ body:has(.kt-modal.is-open) {
     overflow-x: auto;
 }
 
+/* Inside a card or other frame: scroll only, no second border */
+.kt-table-wrap--bare {
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+
 .kt-table {
     width: 100%;
     border-collapse: collapse;
