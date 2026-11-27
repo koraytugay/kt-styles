@@ -20,6 +20,7 @@
 @import url("components/card.css");
 @import url("components/chart.css");
 @import url("components/choice.css");
+@import url("components/disclosure.css");
 @import url("components/feedback.css");
 @import url("components/form.css");
 @import url("components/kv.css");
@@ -30,6 +31,7 @@
 @import url("components/table.css");
 @import url("components/thumb.css");
 @import url("components/tooltip.css");
+@import url("components/versus.css");
 
 /* Utilities — always last */
 @import url("utilities.css");

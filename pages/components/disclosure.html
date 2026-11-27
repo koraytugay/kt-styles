@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Disclosure · kt-styles</title>
+    <link rel="stylesheet" href="../../css/kt.css">
+    <link rel="stylesheet" href="../../showcase/showcase.css">
+    <script src="../../showcase/registry.js"></script>
+    <script src="../../showcase/showcase.js"></script>
+</head>
+<body>
+<main>
+    <header class="sc-page-head">
+        <div class="kt-eyebrow">Components</div>
+        <h1>Disclosure</h1>
+        <p class="kt-lead">A collapsible panel on a native <code>&lt;details&gt;</code>. No script needed.</p>
+    </header>
+
+    <section>
+        <h2>Panel</h2>
+        <p>Combine with <code>.kt-card</code> for a framed panel. The <code>&lt;summary&gt;</code> is always visible; add <code>open</code> to start expanded.</p>
+        <div class="sc-example" data-title="Collapsed and expanded">
+            <div class="sc-preview">
+                <div class="kt-stack">
+                    <details class="kt-disclosure kt-card">
+                        <summary class="kt-card__body kt-fs-sm">Summary: 5 OK · <strong>1 needs attention</strong></summary>
+                        <p class="kt-card__body kt-fs-sm">Hidden content.</p>
+                    </details>
+                    <details class="kt-disclosure kt-card" open>
+                        <summary class="kt-card__body kt-fs-sm">Summary: expanded</summary>
+                        <p class="kt-card__body kt-fs-sm">Visible content.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Class reference</h2>
+        <div class="kt-table-wrap sc-ref"><table class="kt-table">
+            <thead><tr><th>Class</th><th>Description</th></tr></thead>
+            <tbody>
+                <tr><td><code>.kt-disclosure</code></td><td>On a <code>&lt;details&gt;</code>: pointer cursor and no text selection on its <code>&lt;summary&gt;</code>.</td></tr>
+            </tbody>
+        </table></div>
+    </section>
+</main>
+</body>
+</html>

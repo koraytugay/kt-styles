@@ -69,6 +69,29 @@
 /* Push an item to the far end of a flex row */
 .kt-ml-auto { margin-left: auto !important; }
 
+/* Centered column with a max width (small 360px / large 760px) */
+.kt-mx-auto { margin-left: auto !important; margin-right: auto !important; }
+.kt-w-sm { max-width: var(--kt-w-sm); }
+.kt-w-lg { max-width: var(--kt-w-lg); }
+
+/* ---------- Gap: sets the gap of .kt-stack / .kt-cluster / .kt-grid (4, 8, 12, 16, 20, 24px) ---------- */
+.kt-gap-1 { --kt-gap: var(--kt-space-1); --kt-grid-gap: var(--kt-space-1); }
+.kt-gap-2 { --kt-gap: var(--kt-space-2); --kt-grid-gap: var(--kt-space-2); }
+.kt-gap-3 { --kt-gap: var(--kt-space-3); --kt-grid-gap: var(--kt-space-3); }
+.kt-gap-4 { --kt-gap: var(--kt-space-4); --kt-grid-gap: var(--kt-space-4); }
+.kt-gap-5 { --kt-gap: var(--kt-space-5); --kt-grid-gap: var(--kt-space-5); }
+.kt-gap-6 { --kt-gap: var(--kt-space-6); --kt-grid-gap: var(--kt-space-6); }
+
+/* ---------- Flex alignment (for .kt-cluster / .kt-stack) ---------- */
+.kt-justify-center { justify-content: center; }
+.kt-items-start    { align-items: flex-start; }
+.kt-nowrap         { flex-wrap: nowrap; }
+/* Fill the rest of the row; wraps below --kt-grow-basis (default 0) */
+.kt-grow           { flex: 1 1 var(--kt-grow-basis, 0%); min-width: 0; }
+
+/* ---------- State: de-emphasized (excluded, stale, unavailable) ---------- */
+.is-dimmed { opacity: 0.5; }
+
 /* ---------- Overflow ---------- */
 .kt-truncate {
     overflow: hidden;

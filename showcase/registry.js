@@ -34,6 +34,7 @@ window.KT_REGISTRY = [
             { title: 'Cards', path: 'pages/components/cards.html' },
             { title: 'Chart furniture', path: 'pages/components/chart.html' },
             { title: 'Choices', path: 'pages/components/choices.html' },
+            { title: 'Disclosure', path: 'pages/components/disclosure.html' },
             { title: 'Feedback', path: 'pages/components/feedback.html' },
             { title: 'Forms', path: 'pages/components/forms.html' },
             { title: 'Key-value list', path: 'pages/components/key-value.html' },
@@ -44,6 +45,7 @@ window.KT_REGISTRY = [
             { title: 'Tables', path: 'pages/components/tables.html' },
             { title: 'Thumbnails', path: 'pages/components/thumbnails.html' },
             { title: 'Tooltip', path: 'pages/components/tooltip.html' },
+            { title: 'Versus', path: 'pages/components/versus.html' },
         ],
     },
 ];

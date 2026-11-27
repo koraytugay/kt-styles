@@ -64,6 +64,10 @@
     --kt-space-10: 40px;
     --kt-space-12: 48px;
 
+    /* Widths for narrow centered columns (.kt-w-sm, .kt-versus) */
+    --kt-w-sm: 360px;
+    --kt-w-lg: 760px;
+
     /* ---------- Radii ---------- */
     --kt-radius-sm: 4px;
     --kt-radius-md: 6px;
@@ -510,6 +514,10 @@ mark {
     --kt-grid-gap: var(--kt-space-3);
 }
 
+/* Wide: roomy columns for side-by-side sections; combine with --fit. They
+   stack on phones instead of becoming 2 narrow columns. */
+.kt-grid--wide { --kt-grid-min: 380px; }
+
 /* Fixed column counts */
 .kt-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .kt-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -521,7 +529,7 @@ mark {
     .kt-grid { --kt-grid-gap: var(--kt-space-2); }
 
     /* Auto grids and 3/4-column grids become 2 columns on phones */
-    .kt-grid:not(.kt-grid--list, .kt-grid--2),
+    .kt-grid:not(.kt-grid--list, .kt-grid--2, .kt-grid--wide),
     .kt-grid--3,
     .kt-grid--4 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -649,6 +657,9 @@ mark {
     font-size: var(--kt-fs-xs);
     color: var(--kt-text-muted);
 }
+
+/* De-emphasized chip (e.g. stale data): dashed edge + .is-dimmed */
+.kt-chip.is-dimmed { border-style: dashed; }
 
 a.kt-chip:hover,
 button.kt-chip:hover {
@@ -1708,6 +1719,31 @@ a.kt-media-card:hover,
 }
 
 
+/* ---- css/components/disclosure.css ---- */
+/* ==========================================================================
+   kt-styles · Disclosure
+   A collapsible panel built on <details>: the <summary> is the always-visible
+   header, everything else is revealed on click. Combine with .kt-card for a
+   framed panel.
+
+   <details class="kt-disclosure kt-card">
+     <summary class="kt-card__body">Summary text</summary>
+     <p class="kt-card__body">Hidden content.</p>
+   </details>
+
+   Set the `open` attribute to start expanded.
+   ========================================================================== */
+
+.kt-disclosure > summary {
+    cursor: pointer;
+    user-select: none;
+}
+
+.kt-disclosure > summary:hover {
+    color: var(--kt-text);
+}
+
+
 /* ---- css/components/feedback.css ---- */
 /* ==========================================================================
    kt-styles · Feedback
@@ -1804,6 +1840,10 @@ a.kt-media-card:hover,
 }
 
 .kt-empty { gap: var(--kt-space-1); }
+
+/* An empty-result message inside a grid spans every column */
+.kt-grid > .kt-empty,
+.kt-thumb-grid > .kt-empty { grid-column: 1 / -1; }
 
 .kt-empty__icon {
     font-size: 2rem;
@@ -2079,6 +2119,7 @@ a.kt-media-card:hover,
     color: var(--kt-text);
 }
 
+.kt-checkbox,
 .kt-check input {
     width: 14px;
     height: 14px;
@@ -2458,6 +2499,9 @@ body:has(.kt-modal.is-open) {
 /* Close button: sits at the end of the header; floats top-right when there is no header */
 .kt-modal__header .kt-modal__close { margin-left: auto; }
 
+/* Header whose dialog has a floating close button: keep the title clear of it */
+.kt-modal__header--clear-close { padding-right: var(--kt-space-12); }
+
 .kt-modal__dialog > .kt-modal__close {
     position: absolute;
     top: var(--kt-space-3);
@@ -2798,7 +2842,7 @@ body:has(.kt-modal.is-open) {
    </a>
 
    Size: fluid by default (fills its grid cell). Fixed sizes: --sm (40px),
-   --md (48px), --lg (64px), or set --kt-thumb-size.
+   --md (48px), --lg (64px), --xl (160px), or set --kt-thumb-size.
 
    A gallery of fluid thumbnails:
    <div class="kt-thumb-grid">…kt-thumb…</div>        (tune with --kt-thumb-min)
@@ -2852,6 +2896,7 @@ button.kt-thumb:hover,
 .kt-thumb--sm { --kt-thumb-size: 40px; --kt-thumb-radius: var(--kt-radius-sm); }
 .kt-thumb--md { --kt-thumb-size: 48px; }
 .kt-thumb--lg { --kt-thumb-size: 64px; }
+.kt-thumb--xl { --kt-thumb-size: 160px; }
 
 /* ---------- Overlays ---------- */
 .kt-thumb__badge,
@@ -3000,6 +3045,43 @@ button.kt-thumb:hover,
 }
 
 
+/* ---- css/components/versus.css ---- */
+/* ==========================================================================
+   kt-styles · Versus
+   Two options side by side with a label between them (head-to-head choice).
+   Collapses its gap on phones but keeps both options in one row. An optional
+   header spans the full width above them.
+
+   <div class="kt-versus">
+     <div class="kt-versus__header">…round title, progress…</div>
+     <div class="kt-media-card">Option A</div>
+     <div class="kt-versus__label">VS</div>
+     <div class="kt-media-card">Option B</div>
+   </div>
+   ========================================================================== */
+
+.kt-versus {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: var(--kt-space-5);
+    max-width: var(--kt-w-lg);
+    margin: 0 auto;
+}
+
+.kt-versus__header { grid-column: 1 / -1; }
+
+.kt-versus__label {
+    font-size: var(--kt-fs-xl);
+    font-weight: var(--kt-weight-bold);
+    color: var(--kt-text-muted);
+}
+
+@media (max-width: 768px) {
+    .kt-versus { gap: var(--kt-space-2); }
+}
+
+
 /* Utilities — always last */
 
 /* ---- css/utilities.css ---- */
@@ -3073,6 +3155,29 @@ button.kt-thumb:hover,
 
 /* Push an item to the far end of a flex row */
 .kt-ml-auto { margin-left: auto !important; }
+
+/* Centered column with a max width (small 360px / large 760px) */
+.kt-mx-auto { margin-left: auto !important; margin-right: auto !important; }
+.kt-w-sm { max-width: var(--kt-w-sm); }
+.kt-w-lg { max-width: var(--kt-w-lg); }
+
+/* ---------- Gap: sets the gap of .kt-stack / .kt-cluster / .kt-grid (4, 8, 12, 16, 20, 24px) ---------- */
+.kt-gap-1 { --kt-gap: var(--kt-space-1); --kt-grid-gap: var(--kt-space-1); }
+.kt-gap-2 { --kt-gap: var(--kt-space-2); --kt-grid-gap: var(--kt-space-2); }
+.kt-gap-3 { --kt-gap: var(--kt-space-3); --kt-grid-gap: var(--kt-space-3); }
+.kt-gap-4 { --kt-gap: var(--kt-space-4); --kt-grid-gap: var(--kt-space-4); }
+.kt-gap-5 { --kt-gap: var(--kt-space-5); --kt-grid-gap: var(--kt-space-5); }
+.kt-gap-6 { --kt-gap: var(--kt-space-6); --kt-grid-gap: var(--kt-space-6); }
+
+/* ---------- Flex alignment (for .kt-cluster / .kt-stack) ---------- */
+.kt-justify-center { justify-content: center; }
+.kt-items-start    { align-items: flex-start; }
+.kt-nowrap         { flex-wrap: nowrap; }
+/* Fill the rest of the row; wraps below --kt-grow-basis (default 0) */
+.kt-grow           { flex: 1 1 var(--kt-grow-basis, 0%); min-width: 0; }
+
+/* ---------- State: de-emphasized (excluded, stale, unavailable) ---------- */
+.is-dimmed { opacity: 0.5; }
 
 /* ---------- Overflow ---------- */
 .kt-truncate {

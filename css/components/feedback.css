@@ -94,6 +94,10 @@
 
 .kt-empty { gap: var(--kt-space-1); }
 
+/* An empty-result message inside a grid spans every column */
+.kt-grid > .kt-empty,
+.kt-thumb-grid > .kt-empty { grid-column: 1 / -1; }
+
 .kt-empty__icon {
     font-size: 2rem;
     line-height: 1;

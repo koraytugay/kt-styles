@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Versus · kt-styles</title>
+    <link rel="stylesheet" href="../../css/kt.css">
+    <link rel="stylesheet" href="../../showcase/showcase.css">
+    <script src="../../showcase/registry.js"></script>
+    <script src="../../showcase/showcase.js"></script>
+</head>
+<body>
+<main>
+    <header class="sc-page-head">
+        <div class="kt-eyebrow">Components</div>
+        <h1>Versus</h1>
+        <p class="kt-lead">Two options side by side with a label between them, for head-to-head choices.</p>
+    </header>
+
+    <section>
+        <h2>Head to head</h2>
+        <p>Both options stay in one row, even on phones (the gap shrinks). An optional <code>__header</code> spans the full width above them.</p>
+        <div class="sc-example" data-title="Header, two options, label">
+            <div class="sc-preview">
+                <div class="kt-versus">
+                    <div class="kt-versus__header">
+                        <div class="kt-split kt-fs-sm kt-mb-2">
+                            <strong>Round 1</strong>
+                            <span class="kt-text-muted">Match 1 of 4</span>
+                        </div>
+                        <div class="kt-progress"><div class="kt-progress__bar" style="width: 25%"></div></div>
+                    </div>
+                    <div class="kt-card kt-card--padded kt-align-center">Option A</div>
+                    <div class="kt-versus__label">VS</div>
+                    <div class="kt-card kt-card--padded kt-align-center">Option B</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Class reference</h2>
+        <div class="kt-table-wrap sc-ref"><table class="kt-table">
+            <thead><tr><th>Class</th><th>Description</th></tr></thead>
+            <tbody>
+                <tr><td><code>.kt-versus</code></td><td>Three-column grid (option, label, option), centered, up to 760px wide.</td></tr>
+                <tr><td><code>.kt-versus__header</code></td><td>Spans the full width above the options.</td></tr>
+                <tr><td><code>.kt-versus__label</code></td><td>The muted label between the options (e.g. "VS").</td></tr>
+            </tbody>
+        </table></div>
+    </section>
+</main>
+</body>
+</html>

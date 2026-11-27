@@ -111,6 +111,9 @@ body:has(.kt-modal.is-open) {
 /* Close button: sits at the end of the header; floats top-right when there is no header */
 .kt-modal__header .kt-modal__close { margin-left: auto; }
 
+/* Header whose dialog has a floating close button: keep the title clear of it */
+.kt-modal__header--clear-close { padding-right: var(--kt-space-12); }
+
 .kt-modal__dialog > .kt-modal__close {
     position: absolute;
     top: var(--kt-space-3);

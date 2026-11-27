@@ -1,0 +1,22 @@
+/* ==========================================================================
+   kt-styles · Disclosure
+   A collapsible panel built on <details>: the <summary> is the always-visible
+   header, everything else is revealed on click. Combine with .kt-card for a
+   framed panel.
+
+   <details class="kt-disclosure kt-card">
+     <summary class="kt-card__body">Summary text</summary>
+     <p class="kt-card__body">Hidden content.</p>
+   </details>
+
+   Set the `open` attribute to start expanded.
+   ========================================================================== */
+
+.kt-disclosure > summary {
+    cursor: pointer;
+    user-select: none;
+}
+
+.kt-disclosure > summary:hover {
+    color: var(--kt-text);
+}

@@ -187,6 +187,7 @@
     color: var(--kt-text);
 }
 
+.kt-checkbox,
 .kt-check input {
     width: 14px;
     height: 14px;

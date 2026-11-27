@@ -89,6 +89,9 @@
     color: var(--kt-text-muted);
 }
 
+/* De-emphasized chip (e.g. stale data): dashed edge + .is-dimmed */
+.kt-chip.is-dimmed { border-style: dashed; }
+
 a.kt-chip:hover,
 button.kt-chip:hover {
     color: var(--kt-text);

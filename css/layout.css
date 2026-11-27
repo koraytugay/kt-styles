@@ -36,6 +36,10 @@
     --kt-grid-gap: var(--kt-space-3);
 }
 
+/* Wide: roomy columns for side-by-side sections; combine with --fit. They
+   stack on phones instead of becoming 2 narrow columns. */
+.kt-grid--wide { --kt-grid-min: 380px; }
+
 /* Fixed column counts */
 .kt-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .kt-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -47,7 +51,7 @@
     .kt-grid { --kt-grid-gap: var(--kt-space-2); }
 
     /* Auto grids and 3/4-column grids become 2 columns on phones */
-    .kt-grid:not(.kt-grid--list, .kt-grid--2),
+    .kt-grid:not(.kt-grid--list, .kt-grid--2, .kt-grid--wide),
     .kt-grid--3,
     .kt-grid--4 {
         grid-template-columns: repeat(2, minmax(0, 1fr));

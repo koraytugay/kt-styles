@@ -12,7 +12,7 @@
    </a>
 
    Size: fluid by default (fills its grid cell). Fixed sizes: --sm (40px),
-   --md (48px), --lg (64px), or set --kt-thumb-size.
+   --md (48px), --lg (64px), --xl (160px), or set --kt-thumb-size.
 
    A gallery of fluid thumbnails:
    <div class="kt-thumb-grid">…kt-thumb…</div>        (tune with --kt-thumb-min)
@@ -66,6 +66,7 @@ button.kt-thumb:hover,
 .kt-thumb--sm { --kt-thumb-size: 40px; --kt-thumb-radius: var(--kt-radius-sm); }
 .kt-thumb--md { --kt-thumb-size: 48px; }
 .kt-thumb--lg { --kt-thumb-size: 64px; }
+.kt-thumb--xl { --kt-thumb-size: 160px; }
 
 /* ---------- Overlays ---------- */
 .kt-thumb__badge,

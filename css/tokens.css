@@ -51,6 +51,10 @@
     --kt-space-10: 40px;
     --kt-space-12: 48px;
 
+    /* Widths for narrow centered columns (.kt-w-sm, .kt-versus) */
+    --kt-w-sm: 360px;
+    --kt-w-lg: 760px;
+
     /* ---------- Radii ---------- */
     --kt-radius-sm: 4px;
     --kt-radius-md: 6px;
