@@ -55,7 +55,7 @@ Each CSS file in `css/components/` also starts with a markup example in its head
 | Badges | `pages/components/badges.html` | `.kt-badge` (+ color / `--success`/`--danger` / `--soft-*` / `--pill`), `.kt-chip` (`__meta`) |
 | Buttons | `pages/components/buttons.html` | `.kt-btn` (+ `--primary`, `--accent`, `--ghost`, `--danger`, `--sm`, `--lg`, `--pill`, `--icon`, `--block`) |
 | Calendar | `pages/components/calendar.html` | `.kt-calendar` (`__weekday`, `__day` + `.is-outside`/`.is-today`, `__date`) |
-| Cards | `pages/components/cards.html` | `.kt-card` (+ `--selectable` with `aria-pressed`, tones `--success`/`--danger`), `.kt-stat` (+ `--inset`), `.kt-stat-row`, `.kt-media-card` (+ `--square`, `--horizontal`, `--flow`) |
+| Cards | `pages/components/cards.html` | `.kt-card` (+ `--selectable` with `aria-pressed`, tones `--success`/`--danger`), `.kt-stat` (+ `--inset`), `.kt-stat-row`, `.kt-media-card` (+ `--top`, `--square`, `--horizontal`, `--flow`) |
 | Chart furniture | `pages/components/chart.html` | `.kt-chart-layout` (`__plot`), `.kt-readout` (+ `.is-active`, `__header`, `__title`, `__value`, `__sub`, `__section`, `__row`, `__footer`, `__empty`), `.kt-legend` (`__item`, `__swatch` + `--line`/`--dash`) |
 | Choices | `pages/components/choices.html` | `.kt-choices` (+ `--row`, `--kt-choices-min`), `.kt-choice` (+ `--stacked`, tones `--success`/`--danger`, `aria-pressed`, `disabled`), `__key`, `__label` |
 | Disclosure | `pages/components/disclosure.html` | `.kt-disclosure` on a `<details>` (pointer cursor on `<summary>`) |

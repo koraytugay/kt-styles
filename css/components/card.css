@@ -306,6 +306,9 @@ a.kt-media-card:hover,
     object-position: var(--kt-media-position);
 }
 
+/* Keep the top of the image in view (box art, posters) */
+.kt-media-card--top { --kt-media-position: top; }
+
 /* Square media (covers, avatars, thumbnails) */
 .kt-media-card--square .kt-media-card__media {
     height: auto;
